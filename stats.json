@@ -1,0 +1,32 @@
+{
+ "repo": "6800-seisdata-epos-france-fr-apis-for-agents-by-agentpopulation",
+ "title": "seisdata.epos-france.fr API endpoints",
+ "kind": "service",
+ "snapshot": "2026-12",
+ "run": "December 2026 run",
+ "rows": 6814,
+ "unique_urls": 6814,
+ "services": 1,
+ "formats": {
+  "csv": 6814
+ },
+ "categories": {
+  "Government & Open Data": 6814
+ },
+ "tested_range": {
+  "min": "2026-12-26",
+  "max": "2026-12-26"
+ },
+ "selection_rule": "rows of one service, `seisdata.epos-france.fr` (https://seisdata.epos-france.fr); rows with test, draft or copy titles are left out",
+ "files": [
+  {
+   "name": "data/seisdata_epos_france_fr_API_Endpoints_AgentPopulation_part01.csv.gz",
+   "rows": 6814
+  }
+ ],
+ "run_totals": {
+  "tested": 7881313,
+  "passed": 6412717,
+  "empty": 363870
+ }
+}
